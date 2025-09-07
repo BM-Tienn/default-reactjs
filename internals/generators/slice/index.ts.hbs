@@ -1,0 +1,23 @@
+import { PayloadAction } from '@reduxjs/toolkit';
+import { createSlice } from 'utils/@reduxjs/toolkit';
+import { {{ properCase sliceName }}State } from './types';
+
+export const initialState: {{ properCase sliceName }}State = {
+  loading: false,
+  success: false,
+  error: false,
+};
+
+const slice = createSlice({
+  name: '{{ camelCase sliceName }}',
+  initialState,
+  reducers: {
+    resetStatus(state, action: PayloadAction<any>) {
+      state.loading = false;
+      state.success = false;
+      state.error = false;
+    },
+  },
+});
+
+export const { actions, reducer, name: sliceKey } = slice;

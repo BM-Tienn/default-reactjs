@@ -1,0 +1,51 @@
+{
+  "routingFeature": {
+    "title": "Định tuyến chuẩn công nghiệp",
+    "description": "Việc thêm các trang (ví dụ: `/about`) vào ứng dụng của bạn là điều tự nhiên, và routing giúp điều này trở nên khả thi."
+  },
+  "i18nFeature": {
+    "title": "Quốc tế hóa và Số nhiều i18n",
+    "selectLanguage": "Chọn ngôn ngữ",
+    "description": "Các ứng dụng có thể mở rộng cần hỗ trợ nhiều ngôn ngữ, dễ dàng thêm và hỗ trợ nhiều ngôn ngữ. Thay đổi ngôn ngữ bên dưới để xem nó cập nhật trang ngay lập tức mà không cần làm mới."
+  },
+  "feedbackFeature": {
+    "title": "Phản hồi tức thì",
+    "description": "Tận hưởng trải nghiệm phát triển tốt nhất và lập trình ứng dụng của bạn với tốc độ tư duy! Các thay đổi đã lưu của bạn đối với CSS và JS được phản ánh ngay lập tức mà không cần làm mới trang."
+  },
+  "scaffoldingFeature": {
+    "title": "Tạo khung nhanh chóng",
+    "description": "Tự động hóa việc tạo các thành phần, tính năng, tuyến đường, bộ chọn và saga - và các bài kiểm tra của chúng - ngay từ CLI! Tránh việc đấu tranh với phần kết dính của mã và tập trung vào ứng dụng của bạn!"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "save": "Lưu",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "refresh": "Làm mới",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "previous": "Trước đó",
+    "close": "Đóng"
+  },
+  "navigation": {
+    "dashboard": "Bảng điều khiển",
+    "home": "Trang chủ",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "logout": "Đăng xuất",
+    "login": "Đăng nhập"
+  },
+  "messages": {
+    "welcome": "Chào mừng đến với React Boilerplate",
+    "goodbye": "Tạm biệt!",
+    "invalidCredentials": "Thông tin đăng nhập không hợp lệ",
+    "loginSuccess": "Đăng nhập thành công",
+    "logoutSuccess": "Đăng xuất thành công"
+  }
+}

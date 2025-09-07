@@ -1,0 +1,51 @@
+{
+  "routingFeature": {
+    "title": "Industry-standard Routing",
+    "description": "It's natural to want to add pages (e.g. `/about`) to your application, and routing makes this possible."
+  },
+  "i18nFeature": {
+    "title": "i18n Internationalization & Pluralization",
+    "selectLanguage": "Select Language",
+    "description": "Scalable apps need to support multiple languages, easily add and support multiple languages. Change the language below to see how instantly it updates the page without refreshing."
+  },
+  "feedbackFeature": {
+    "title": "Instant Feedback",
+    "description": "Enjoy the best DX and code your app at the speed of thought! Your saved changes to the CSS and JS are reflected instantaneously without refreshing the page."
+  },
+  "scaffoldingFeature": {
+    "title": "Quick Scaffolding",
+    "description": "Automate the creation of components, features, routes, selectors and sagas - and their tests - right from the CLI! Avoid fighting the glue of your code and focus on your app!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "refresh": "Refresh",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login"
+  },
+  "messages": {
+    "welcome": "Welcome to React Boilerplate",
+    "goodbye": "Goodbye!",
+    "invalidCredentials": "Invalid credentials",
+    "loginSuccess": "Login successful",
+    "logoutSuccess": "Logout successful"
+  }
+}

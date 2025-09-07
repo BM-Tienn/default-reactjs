@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "downlevelIteration": true,
+    "importHelpers": true,
+    "removeComments": true,
+    "baseUrl": "./src",
+    "noImplicitAny": false,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "noFallthroughCasesInSwitch": true,
+    "jsx": "react-jsx",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "target": "ESNext",
+    "types": ["node", "vite/client", "vite-plugin-svgr/client"],
+    "isolatedModules": true,
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["./src", "vite.config.mjs"],
+  "exclude": ["./internals", "./node_modules"],
+  "ts-node": {
+    "compilerOptions": {
+      "esModuleInterop": true,
+      "module": "commonjs",
+      "moduleResolution": "node",
+      "noEmit": true,
+      "allowSyntheticDefaultImports": true,
+      "skipLibCheck": true,
+      "ignoreDeprecations": "6.0"
+    }
+  },
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
